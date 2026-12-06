@@ -220,18 +220,18 @@ export const folder: PhotoFolder = {
                 caption: "chip w/ jason",
                 orientation: "h"
             },
-            {
-                filename: "https://images.doctakim.com/gallery/2026/06/019-img-2988-fjy5jz-898ce88b20-350w.webp",
-                responsive: {
-                    src2x: "https://images.doctakim.com/gallery/2026/06/019-img-2988-fjy5jz-d84a29ac0a-700w.webp",
-                    src3x: "https://images.doctakim.com/gallery/2026/06/019-img-2988-fjy5jz-dbe7eaf93a-1050w.webp",
-                    originalSrc: "https://images.doctakim.com/gallery/2026/06/019-img-2988-fjy5jz-9d15d0ca15.jpg",
-                    intrinsicWidth: 3024,
-                    intrinsicHeight: 4032
-                },
-                caption: "",
-                orientation: "v"
-            },
+            // {
+            //     filename: "https://images.doctakim.com/gallery/2026/06/019-img-2988-fjy5jz-898ce88b20-350w.webp",
+            //     responsive: {
+            //         src2x: "https://images.doctakim.com/gallery/2026/06/019-img-2988-fjy5jz-d84a29ac0a-700w.webp",
+            //         src3x: "https://images.doctakim.com/gallery/2026/06/019-img-2988-fjy5jz-dbe7eaf93a-1050w.webp",
+            //         originalSrc: "https://images.doctakim.com/gallery/2026/06/019-img-2988-fjy5jz-9d15d0ca15.jpg",
+            //         intrinsicWidth: 3024,
+            //         intrinsicHeight: 4032
+            //     },
+            //     caption: "",
+            //     orientation: "v"
+            // },
             {
                 filename: "https://images.doctakim.com/gallery/2026/06/020-img-2989-i0ipg4-9ecabbc8cb-350w.webp",
                 responsive: {

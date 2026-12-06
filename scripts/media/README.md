@@ -7,7 +7,8 @@ Run:
 
 ```bash
 npm run media:gallery -- --year 2026 --month 8 --input "/absolute/path/to/photos"
-npm run media:gallery -- --year 2026 --month 11 --input /Users/jjk297/Downloads/11-26
+npm run media:gallery -- --year 2026 --month 12 --input "/Users/jinhan/Downloads/12-26"
+npm run media:gallery -- --year 2026 --month 12 --input "/Users/jjk297/Downloads/12-26"
 ```
 
 Review the displayed order, then enter `y`. The script processes copies, uploads

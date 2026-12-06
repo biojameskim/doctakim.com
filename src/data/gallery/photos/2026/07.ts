@@ -40,18 +40,18 @@ export const folder: PhotoFolder = {
             caption: "2 shots in",
             orientation: "v"
         },
-        {
-            filename: "https://images.doctakim.com/gallery/2026/07/004-img-3300-ca786e23e3-450w.webp",
-            responsive: {
-                src2x: "https://images.doctakim.com/gallery/2026/07/004-img-3300-3a5d895493-900w.webp",
-                src3x: "https://images.doctakim.com/gallery/2026/07/004-img-3300-cd2d96bf3f-1350w.webp",
-                originalSrc: "https://images.doctakim.com/gallery/2026/07/004-img-3300-bea50b2ef2.jpg",
-                intrinsicWidth: 4032,
-                intrinsicHeight: 3024
-            },
-            caption: "",
-            orientation: "h"
-        },
+        // {
+        //     filename: "https://images.doctakim.com/gallery/2026/07/004-img-3300-ca786e23e3-450w.webp",
+        //     responsive: {
+        //         src2x: "https://images.doctakim.com/gallery/2026/07/004-img-3300-3a5d895493-900w.webp",
+        //         src3x: "https://images.doctakim.com/gallery/2026/07/004-img-3300-cd2d96bf3f-1350w.webp",
+        //         originalSrc: "https://images.doctakim.com/gallery/2026/07/004-img-3300-bea50b2ef2.jpg",
+        //         intrinsicWidth: 4032,
+        //         intrinsicHeight: 3024
+        //     },
+        //     caption: "",
+        //     orientation: "h"
+        // },
         {
             filename: "https://images.doctakim.com/gallery/2026/07/005-img-3317-6f18961b91-450w.webp",
             responsive: {
@@ -112,18 +112,18 @@ export const folder: PhotoFolder = {
             caption: "",
             orientation: "h"
         },
-        {
-            filename: "https://images.doctakim.com/gallery/2026/07/010-img-3397-ac507b3df2-350w.webp",
-            responsive: {
-                src2x: "https://images.doctakim.com/gallery/2026/07/010-img-3397-9ce05abef5-700w.webp",
-                src3x: "https://images.doctakim.com/gallery/2026/07/010-img-3397-2c28bc0f1c-1050w.webp",
-                originalSrc: "https://images.doctakim.com/gallery/2026/07/010-img-3397-2f6be6ad7a.jpg",
-                intrinsicWidth: 3024,
-                intrinsicHeight: 4032
-            },
-            caption: "",
-            orientation: "v"
-        },
+        // {
+        //     filename: "https://images.doctakim.com/gallery/2026/07/010-img-3397-ac507b3df2-350w.webp",
+        //     responsive: {
+        //         src2x: "https://images.doctakim.com/gallery/2026/07/010-img-3397-9ce05abef5-700w.webp",
+        //         src3x: "https://images.doctakim.com/gallery/2026/07/010-img-3397-2c28bc0f1c-1050w.webp",
+        //         originalSrc: "https://images.doctakim.com/gallery/2026/07/010-img-3397-2f6be6ad7a.jpg",
+        //         intrinsicWidth: 3024,
+        //         intrinsicHeight: 4032
+        //     },
+        //     caption: "",
+        //     orientation: "v"
+        // },
         {
             filename: "https://images.doctakim.com/gallery/2026/07/011-img-3421-6a035c1456-450w.webp",
             responsive: {
@@ -184,30 +184,30 @@ export const folder: PhotoFolder = {
             caption: "",
             orientation: "v"
         },
-        {
-            filename: "https://images.doctakim.com/gallery/2026/07/016-img-3474-4d8c49c02f-450w.webp",
-            responsive: {
-                src2x: "https://images.doctakim.com/gallery/2026/07/016-img-3474-089cd4de08-900w.webp",
-                src3x: "https://images.doctakim.com/gallery/2026/07/016-img-3474-9efa66f78b-1350w.webp",
-                originalSrc: "https://images.doctakim.com/gallery/2026/07/016-img-3474-2445b0a465.jpg",
-                intrinsicWidth: 4032,
-                intrinsicHeight: 3024
-            },
-            caption: "",
-            orientation: "h"
-        },
-        {
-            filename: "https://images.doctakim.com/gallery/2026/07/017-img-3527-ab9ec0783e-350w.webp",
-            responsive: {
-                src2x: "https://images.doctakim.com/gallery/2026/07/017-img-3527-3afaa38712-700w.webp",
-                src3x: "https://images.doctakim.com/gallery/2026/07/017-img-3527-2ad15aeb31-1050w.webp",
-                originalSrc: "https://images.doctakim.com/gallery/2026/07/017-img-3527-b56e5464e5.jpg",
-                intrinsicWidth: 3024,
-                intrinsicHeight: 4032
-            },
-            caption: "1일",
-            orientation: "v"
-        },
+        // {
+        //     filename: "https://images.doctakim.com/gallery/2026/07/016-img-3474-4d8c49c02f-450w.webp",
+        //     responsive: {
+        //         src2x: "https://images.doctakim.com/gallery/2026/07/016-img-3474-089cd4de08-900w.webp",
+        //         src3x: "https://images.doctakim.com/gallery/2026/07/016-img-3474-9efa66f78b-1350w.webp",
+        //         originalSrc: "https://images.doctakim.com/gallery/2026/07/016-img-3474-2445b0a465.jpg",
+        //         intrinsicWidth: 4032,
+        //         intrinsicHeight: 3024
+        //     },
+        //     caption: "",
+        //     orientation: "h"
+        // },
+        // {
+        //     filename: "https://images.doctakim.com/gallery/2026/07/017-img-3527-ab9ec0783e-350w.webp",
+        //     responsive: {
+        //         src2x: "https://images.doctakim.com/gallery/2026/07/017-img-3527-3afaa38712-700w.webp",
+        //         src3x: "https://images.doctakim.com/gallery/2026/07/017-img-3527-2ad15aeb31-1050w.webp",
+        //         originalSrc: "https://images.doctakim.com/gallery/2026/07/017-img-3527-b56e5464e5.jpg",
+        //         intrinsicWidth: 3024,
+        //         intrinsicHeight: 4032
+        //     },
+        //     caption: "1일",
+        //     orientation: "v"
+        // },
         {
             filename: "https://images.doctakim.com/gallery/2026/07/018-img-3528-6c308dfc53-450w.webp",
             responsive: {
@@ -244,42 +244,42 @@ export const folder: PhotoFolder = {
             caption: "parallel play",
             orientation: "h"
         },
-        {
-            filename: "https://images.doctakim.com/gallery/2026/07/021-img-3646-bcdf7420f6-450w.webp",
-            responsive: {
-                src2x: "https://images.doctakim.com/gallery/2026/07/021-img-3646-d435d5e1f0-900w.webp",
-                src3x: "https://images.doctakim.com/gallery/2026/07/021-img-3646-b578d08357-1350w.webp",
-                originalSrc: "https://images.doctakim.com/gallery/2026/07/021-img-3646-35e0c3cd58.jpg",
-                intrinsicWidth: 4032,
-                intrinsicHeight: 3024
-            },
-            caption: "",
-            orientation: "h"
-        },
-        {
-            filename: "https://images.doctakim.com/gallery/2026/07/022-img-3669-191d01a792-450w.webp",
-            responsive: {
-                src2x: "https://images.doctakim.com/gallery/2026/07/022-img-3669-575383d795-900w.webp",
-                src3x: "https://images.doctakim.com/gallery/2026/07/022-img-3669-83b210f6aa-1350w.webp",
-                originalSrc: "https://images.doctakim.com/gallery/2026/07/022-img-3669-1c3f7fa9d1.jpg",
-                intrinsicWidth: 4032,
-                intrinsicHeight: 3024
-            },
-            caption: "zzz",
-            orientation: "h"
-        },
-        {
-            filename: "https://images.doctakim.com/gallery/2026/07/023-img-3678-9e02fd780f-450w.webp",
-            responsive: {
-                src2x: "https://images.doctakim.com/gallery/2026/07/023-img-3678-865df620da-900w.webp",
-                src3x: "https://images.doctakim.com/gallery/2026/07/023-img-3678-6b4be71388-1350w.webp",
-                originalSrc: "https://images.doctakim.com/gallery/2026/07/023-img-3678-c98fb52587.jpg",
-                intrinsicWidth: 4032,
-                intrinsicHeight: 3024
-            },
-            caption: "",
-            orientation: "h"
-        },
+        // {
+        //     filename: "https://images.doctakim.com/gallery/2026/07/021-img-3646-bcdf7420f6-450w.webp",
+        //     responsive: {
+        //         src2x: "https://images.doctakim.com/gallery/2026/07/021-img-3646-d435d5e1f0-900w.webp",
+        //         src3x: "https://images.doctakim.com/gallery/2026/07/021-img-3646-b578d08357-1350w.webp",
+        //         originalSrc: "https://images.doctakim.com/gallery/2026/07/021-img-3646-35e0c3cd58.jpg",
+        //         intrinsicWidth: 4032,
+        //         intrinsicHeight: 3024
+        //     },
+        //     caption: "",
+        //     orientation: "h"
+        // },
+        // {
+        //     filename: "https://images.doctakim.com/gallery/2026/07/022-img-3669-191d01a792-450w.webp",
+        //     responsive: {
+        //         src2x: "https://images.doctakim.com/gallery/2026/07/022-img-3669-575383d795-900w.webp",
+        //         src3x: "https://images.doctakim.com/gallery/2026/07/022-img-3669-83b210f6aa-1350w.webp",
+        //         originalSrc: "https://images.doctakim.com/gallery/2026/07/022-img-3669-1c3f7fa9d1.jpg",
+        //         intrinsicWidth: 4032,
+        //         intrinsicHeight: 3024
+        //     },
+        //     caption: "zzz",
+        //     orientation: "h"
+        // },
+        // {
+        //     filename: "https://images.doctakim.com/gallery/2026/07/023-img-3678-9e02fd780f-450w.webp",
+        //     responsive: {
+        //         src2x: "https://images.doctakim.com/gallery/2026/07/023-img-3678-865df620da-900w.webp",
+        //         src3x: "https://images.doctakim.com/gallery/2026/07/023-img-3678-6b4be71388-1350w.webp",
+        //         originalSrc: "https://images.doctakim.com/gallery/2026/07/023-img-3678-c98fb52587.jpg",
+        //         intrinsicWidth: 4032,
+        //         intrinsicHeight: 3024
+        //     },
+        //     caption: "",
+        //     orientation: "h"
+        // },
         {
             filename: "https://images.doctakim.com/gallery/2026/07/024-img-3719-2dd13d43af-350w.webp",
             responsive: {
@@ -316,18 +316,18 @@ export const folder: PhotoFolder = {
             caption: "",
             orientation: "v"
         },
-        {
-            filename: "https://images.doctakim.com/gallery/2026/07/027-img-3786-6a422bdd75-450w.webp",
-            responsive: {
-                src2x: "https://images.doctakim.com/gallery/2026/07/027-img-3786-60bf64a602-900w.webp",
-                src3x: "https://images.doctakim.com/gallery/2026/07/027-img-3786-a25285fd77-1350w.webp",
-                originalSrc: "https://images.doctakim.com/gallery/2026/07/027-img-3786-72e70a7189.jpg",
-                intrinsicWidth: 4032,
-                intrinsicHeight: 3024
-            },
-            caption: "",
-            orientation: "h"
-        },
+        // {
+        //     filename: "https://images.doctakim.com/gallery/2026/07/027-img-3786-6a422bdd75-450w.webp",
+        //     responsive: {
+        //         src2x: "https://images.doctakim.com/gallery/2026/07/027-img-3786-60bf64a602-900w.webp",
+        //         src3x: "https://images.doctakim.com/gallery/2026/07/027-img-3786-a25285fd77-1350w.webp",
+        //         originalSrc: "https://images.doctakim.com/gallery/2026/07/027-img-3786-72e70a7189.jpg",
+        //         intrinsicWidth: 4032,
+        //         intrinsicHeight: 3024
+        //     },
+        //     caption: "",
+        //     orientation: "h"
+        // },
         {
             filename: "https://images.doctakim.com/gallery/2026/07/028-img-3851-c24e6abf9a-350w.webp",
             responsive: {
